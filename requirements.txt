@@ -22,3 +22,14 @@ pytest>=8.0
 # Visualization (not used yet)
 matplotlib>=3.9
 seaborn>=0.13
+
+# LDREF (folder containing reference genotype data, goes in data)
+Since I am unable to push the LDREF folder even though it should be within file size limits, it can be downloaded here instead:
+https://github.com/TiffanyAmariuta/TCSC/blob/main/README.md
+
+Running this in terminal should also work:
+wget https://data.broadinstitute.org/alkesgroup/FUSION/LDREF.tar.bz2
+tar xjvf LDREF.tar.bz2
+
+# expression_weights.tsv (tsv containing consolidated, converted weights)
+Acquire a local copy by running convert_weights.R
